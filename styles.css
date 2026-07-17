@@ -1,0 +1,444 @@
+:root {
+  /* Dark mode (default) */
+  --bg: #0B0F0E;
+  --panel: #121917;
+  --panel2: #17211E;
+  --line: #22302A;
+  --ink: #E7F2EC;
+  --mute: #7C948C;
+  --go: #3ED98A;
+  --caution: #F2B84B;
+  --stop: #F2545C;
+  --input-bg: #0F1513;
+  --scrollbar-thumb: #22302A;
+  --scan-opacity: 0.015;
+  --crumb-inactive: #7C948C;
+  --crumb-active: #3ED98A;
+  --light-off-bg: #1A2320;
+  --light-go-glow: rgba(62,217,138,.65);
+  --light-caution-glow: rgba(242,184,75,.65);
+  --light-stop-glow: rgba(242,84,92,.65);
+  --crumb-active-glow: rgba(62,217,138,.8);
+  --btn-hover-border: #7C948C;
+  --btn-hover-bg: rgba(62,217,138,.1);
+  --edit-panel-border: #22302A;
+  --focus-border: #3ED98A;
+  --go-bg: rgba(62,217,138,.1);
+  --go-border: #3ED98A;
+  --stop-border: rgba(242,84,92,.4);
+  --stop-hover-bg: rgba(242,84,92,.1);
+  --go-btn-bg: #3ED98A;
+  --go-btn-text: #0B0F0E;
+  --reset-border: rgba(242,84,92,.4);
+  --reset-hover-bg: rgba(242,84,92,.1);
+  --go-btn-hover: rgba(62,217,138,.2);
+  --aligned-status: #3ED98A;
+  --caution-status: #F2B84B;
+  --stop-status: #F2545C;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #F5F8F6;
+    --panel: #FFFFFF;
+    --panel2: #EBF1ED;
+    --line: #C8D4CE;
+    --ink: #1A2320;
+    --mute: #5A7268;
+    --go: #2E9B5E;
+    --caution: #C49038;
+    --stop: #C44046;
+    --input-bg: #FFFFFF;
+    --scrollbar-thumb: #C8D4CE;
+    --scan-opacity: 0.008;
+    --crumb-inactive: #5A7268;
+    --crumb-active: #2E9B5E;
+    --light-off-bg: #E0E8E4;
+    --light-go-glow: rgba(46,155,94,.4);
+    --light-caution-glow: rgba(196,144,56,.4);
+    --light-stop-glow: rgba(196,64,70,.4);
+    --crumb-active-glow: rgba(46,155,94,.6);
+    --btn-hover-border: #5A7268;
+    --btn-hover-bg: rgba(46,155,94,.1);
+    --edit-panel-border: #C8D4CE;
+    --focus-border: #2E9B5E;
+    --go-bg: rgba(46,155,94,.1);
+    --go-border: #2E9B5E;
+    --stop-border: rgba(196,64,70,.4);
+    --stop-hover-bg: rgba(196,64,70,.1);
+    --go-btn-bg: #2E9B5E;
+    --go-btn-text: #FFFFFF;
+    --reset-border: rgba(196,64,70,.4);
+    --reset-hover-bg: rgba(196,64,70,.1);
+    --go-btn-hover: rgba(46,155,94,.2);
+    --aligned-status: #2E9B5E;
+    --caution-status: #C49038;
+    --stop-status: #C44046;
+  }
+}
+
+[data-theme="light"] {
+  --bg: #F5F8F6;
+  --panel: #FFFFFF;
+  --panel2: #EBF1ED;
+  --line: #C8D4CE;
+  --ink: #1A2320;
+  --mute: #5A7268;
+  --go: #2E9B5E;
+  --caution: #C49038;
+  --stop: #C44046;
+  --input-bg: #FFFFFF;
+  --scrollbar-thumb: #C8D4CE;
+  --scan-opacity: 0.008;
+  --crumb-inactive: #5A7268;
+  --crumb-active: #2E9B5E;
+  --light-off-bg: #E0E8E4;
+  --light-go-glow: rgba(46,155,94,.4);
+  --light-caution-glow: rgba(196,144,56,.4);
+  --light-stop-glow: rgba(196,64,70,.4);
+  --crumb-active-glow: rgba(46,155,94,.6);
+  --btn-hover-border: #5A7268;
+  --btn-hover-bg: rgba(46,155,94,.1);
+  --edit-panel-border: #C8D4CE;
+  --focus-border: #2E9B5E;
+  --go-bg: rgba(46,155,94,.1);
+  --go-border: #2E9B5E;
+  --stop-border: rgba(196,64,70,.4);
+  --stop-hover-bg: rgba(196,64,70,.1);
+  --go-btn-bg: #2E9B5E;
+  --go-btn-text: #FFFFFF;
+  --reset-border: rgba(196,64,70,.4);
+  --reset-hover-bg: rgba(196,64,70,.1);
+  --go-btn-hover: rgba(46,155,94,.2);
+  --aligned-status: #2E9B5E;
+  --caution-status: #C49038;
+  --stop-status: #C44046;
+}
+
+[data-theme="dark"] {
+  --bg: #0B0F0E;
+  --panel: #121917;
+  --panel2: #17211E;
+  --line: #22302A;
+  --ink: #E7F2EC;
+  --mute: #7C948C;
+  --go: #3ED98A;
+  --caution: #F2B84B;
+  --stop: #F2545C;
+  --input-bg: #0F1513;
+  --scrollbar-thumb: #22302A;
+  --scan-opacity: 0.015;
+  --crumb-inactive: #7C948C;
+  --crumb-active: #3ED98A;
+  --light-off-bg: #1A2320;
+  --light-go-glow: rgba(62,217,138,.65);
+  --light-caution-glow: rgba(242,184,75,.65);
+  --light-stop-glow: rgba(242,84,92,.65);
+  --crumb-active-glow: rgba(62,217,138,.8);
+  --btn-hover-border: #7C948C;
+  --btn-hover-bg: rgba(62,217,138,.1);
+  --edit-panel-border: #22302A;
+  --focus-border: #3ED98A;
+  --go-bg: rgba(62,217,138,.1);
+  --go-border: #3ED98A;
+  --stop-border: rgba(242,84,92,.4);
+  --stop-hover-bg: rgba(242,84,92,.1);
+  --go-btn-bg: #3ED98A;
+  --go-btn-text: #0B0F0E;
+  --reset-border: rgba(242,84,92,.4);
+  --reset-hover-bg: rgba(242,84,92,.1);
+  --go-btn-hover: rgba(62,217,138,.2);
+  --aligned-status: #3ED98A;
+  --caution-status: #F2B84B;
+  --stop-status: #F2545C;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: "Noto Sans Thai", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.font-thai {
+  font-family: "Noto Sans Thai", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.light {
+  transition: box-shadow .3s ease, background-color .3s ease, opacity .3s ease;
+}
+
+.light-off {
+  background-color: var(--light-off-bg);
+  box-shadow: none;
+  opacity: .45;
+}
+
+.light-go {
+  background-color: var(--go);
+  box-shadow: 0 0 18px 2px var(--light-go-glow);
+  opacity: 1;
+}
+
+.light-caution {
+  background-color: var(--caution);
+  box-shadow: 0 0 18px 2px var(--light-caution-glow);
+  opacity: 1;
+}
+
+.light-stop {
+  background-color: var(--stop);
+  box-shadow: 0 0 18px 2px var(--light-stop-glow);
+  opacity: 1;
+}
+
+.scan {
+  background-image: repeating-linear-gradient(180deg, rgba(255,255,255,var(--scan-opacity)) 0px, rgba(255,255,255,var(--scan-opacity)) 1px, transparent 1px, transparent 3px);
+}
+
+.crumb-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--crumb-inactive);
+}
+
+.crumb-dot.active {
+  background: var(--crumb-active);
+  box-shadow: 0 0 6px var(--crumb-active-glow);
+}
+
+textarea,
+input[type=text],
+select {
+  background: var(--input-bg);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+textarea:focus,
+input[type=text]:focus,
+select:focus {
+  outline: none;
+  border-color: var(--focus-border);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .light,
+  body {
+    transition: none;
+  }
+}
+
+/* Theme toggle button */
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  transition: border-color 0.3s ease, background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--btn-hover-border);
+  background: var(--btn-hover-bg);
+  transform: scale(1.08);
+}
+
+.theme-toggle:active {
+  transform: scale(0.94);
+}
+
+.theme-toggle:focus {
+  outline: none;
+  border-color: var(--go);
+  box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+.theme-toggle .icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.3s ease;
+}
+
+.theme-toggle .icon svg {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* SVG icons in alert modal + banners */
+#alertIcon svg, .icon svg {
+  width: 1em;
+  height: 1em;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#alertIcon {
+  font-size: 3rem;
+}
+#alertBox[style*="--go"] #alertIcon,
+#alertIcon.go { color: var(--go); }
+#alertIcon.stop { color: var(--stop); }
+
+.theme-toggle:hover .icon {
+  transform: rotate(20deg) scale(1.1);
+}
+
+[data-theme="dark"] .theme-toggle .icon {
+  transform: rotate(0deg);
+}
+
+[data-theme="light"] .theme-toggle .icon {
+  transform: rotate(360deg);
+}
+
+/* Status badge colors */
+.status-go { color: var(--aligned-status); }
+.status-caution { color: var(--caution-status); }
+.status-stop { color: var(--stop-status); }
+
+/* Option letter badge (circular button-like) */
+.opt-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  border: 1px solid var(--line);
+  background: var(--panel2);
+  color: var(--mute);
+  font-family: "Noto Sans Thai", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  margin-right: 0.6rem;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+
+.opt-btn:hover .opt-badge {
+  border-color: var(--go);
+  color: var(--go);
+  background: var(--btn-hover-bg);
+}
+
+/* Risk banner (sticky De-Risk tag) */
+#riskBanner {
+  animation: bannerSlide 0.4s ease;
+}
+@keyframes bannerSlide {
+  from { transform: translateY(-12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Alert modal */
+#alertModal {
+  animation: modalFade 0.25s ease;
+}
+@keyframes modalFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+#alertBox {
+  animation: modalPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes modalPop {
+  from { transform: scale(0.85) translateY(10px); opacity: 0; }
+  to { transform: scale(1) translateY(0); opacity: 1; }
+}
+#alertModal.hidden { display: none; }
+
+/* Preserve newlines in alert message and card description */
+#alertMsg,
+#card p {
+  white-space: pre-line;
+}
+
+/* Fixed controls footer */
+.fixed-footer {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 2rem);
+  max-width: 64rem;
+  z-index: 30;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  box-shadow: 0 -4px 16px rgba(0,0,0,0.15);
+}
+[data-theme="light"] .fixed-footer {
+  box-shadow: 0 -4px 16px rgba(0,0,0,0.06);
+}
+/* Add bottom padding to main container so footer doesn't cover content */
+.max-w-5xl { padding-bottom: 5rem; }
+
+/* Panel backgrounds */
+.bg-panel { background-color: var(--panel); border-color: var(--line); }
+.bg-panel2 { background-color: var(--panel2); border-color: var(--line); }
+.border-line { border-color: var(--line); }
+.text-ink { color: var(--ink); }
+.text-mute { color: var(--mute); }
+.text-go { color: var(--go); }
+.text-caution { color: var(--caution); }
+.text-stop { color: var(--stop); }
+.bg-caution { background-color: var(--caution); }
+.bg-go { background-color: var(--go); }
+.bg-stop { background-color: var(--stop); }
+.text-hull { color: var(--go-btn-text); }
+.bg-go\/10 { background-color: var(--go-bg); }
+.border-go { border-color: var(--go); }
+.border-go\/40 { border-color: var(--go-border); }
+.hover\:bg-go\/20:hover { background-color: var(--go-btn-hover); }
+.hover\:border-go:hover { border-color: var(--go-border); }
+.hover\:text-go:hover { color: var(--go); }
+.hover\:border-mute:hover { border-color: var(--btn-hover-border); }
+.hover\:text-ink:hover { color: var(--ink); }
+.hover\:text-stop:hover { color: var(--stop); }
+.hover\:border-stop:hover { border-color: var(--stop-border); }
+.hover\:bg-stop\/10:hover { background-color: var(--stop-hover-bg); }
+.bg-go { background-color: var(--go-btn-bg); }
+.text-hull { color: var(--go-btn-text); }
+.hover\:opacity-90:hover { opacity: 0.9; }
+.border-stop\/40 { border-color: var(--reset-border); }
+.hover\:bg-stop\/10:hover { background-color: var(--reset-hover-bg); }
+.focus\:border-go:focus { border-color: var(--focus-border); }
+.focus\:outline-none:focus { outline: none; }
